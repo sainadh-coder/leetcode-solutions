@@ -1,10 +1,19 @@
 class Solution {
     public boolean detectCapitalUse(String word) {
-        return word.equals(word.toUpperCase()) ||
-               word.equals(word.toLowerCase()) ||
-               word.equals(
-                   word.substring(0, 1).toUpperCase() +
-                   word.substring(1).toLowerCase()
-               );
+        char[] c = word.toCharArray();
+        boolean allCaps = true;
+        boolean allSmall = true;
+        boolean firstCaps = true;
+        for (int i = 0; i < c.length; i++) {
+            if (Character.isUpperCase(c[i])) {
+                allSmall = false;
+                if (i != 0) {
+                    firstCaps = false;
+                }
+            } else {
+                allCaps = false;
+            }
+        }
+        return allCaps || allSmall || firstCaps;
     }
 }
