@@ -122,6 +122,7 @@ GitHub: https://github.com/sainadh-coder
 | [1998-gcd-sort-of-an-array](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1998-gcd-sort-of-an-array/) | Hard |
 | [2029-stone-game-ix](https://github.com/sainadh-coder/leetcode-solutions/tree/main/2029-stone-game-ix/) | Medium |
 | [2043-simple-bank-system](https://github.com/sainadh-coder/leetcode-solutions/tree/main/2043-simple-bank-system/) | Medium |
+| [2073-time-needed-to-buy-tickets](https://github.com/sainadh-coder/leetcode-solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/sainadh-coder/leetcode-solutions/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/sainadh-coder/leetcode-solutions/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/sainadh-coder/leetcode-solutions/tree/main/2164-sort-even-and-odd-indices-independently/) | Easy |
@@ -672,6 +673,7 @@ GitHub: https://github.com/sainadh-coder
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [1929-concatenation-of-array](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [2043-simple-bank-system](https://github.com/sainadh-coder/leetcode-solutions/tree/main/2043-simple-bank-system/) | Medium |
+| [2073-time-needed-to-buy-tickets](https://github.com/sainadh-coder/leetcode-solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/sainadh-coder/leetcode-solutions/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3612-process-string-with-special-operations-i](https://github.com/sainadh-coder/leetcode-solutions/tree/main/3612-process-string-with-special-operations-i/) | Medium |
 | [3614-process-string-with-special-operations-ii](https://github.com/sainadh-coder/leetcode-solutions/tree/main/3614-process-string-with-special-operations-ii/) | Hard |
@@ -1100,4 +1102,5 @@ GitHub: https://github.com/sainadh-coder
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
+| [2073-time-needed-to-buy-tickets](https://github.com/sainadh-coder/leetcode-solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 <!---LeetCode Topics End-->
