@@ -263,6 +263,7 @@ GitHub: https://github.com/sainadh-coder
 | [0482-license-key-formatting](https://github.com/sainadh-coder/leetcode-solutions/tree/main/0482-license-key-formatting/) | Easy |
 | [0520-detect-capital](https://github.com/sainadh-coder/leetcode-solutions/tree/main/0520-detect-capital/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/sainadh-coder/leetcode-solutions/tree/main/0678-valid-parenthesis-string/) | Medium |
+| [0796-rotate-string](https://github.com/sainadh-coder/leetcode-solutions/tree/main/0796-rotate-string/) | Easy |
 | [0831-masking-personal-information](https://github.com/sainadh-coder/leetcode-solutions/tree/main/0831-masking-personal-information/) | Medium |
 | [0856-score-of-parentheses](https://github.com/sainadh-coder/leetcode-solutions/tree/main/0856-score-of-parentheses/) | Medium |
 | [0940-distinct-subsequences-ii](https://github.com/sainadh-coder/leetcode-solutions/tree/main/0940-distinct-subsequences-ii/) | Hard |
@@ -584,6 +585,7 @@ GitHub: https://github.com/sainadh-coder
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sainadh-coder/leetcode-solutions/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0459-repeated-substring-pattern](https://github.com/sainadh-coder/leetcode-solutions/tree/main/0459-repeated-substring-pattern/) | Easy |
+| [0796-rotate-string](https://github.com/sainadh-coder/leetcode-solutions/tree/main/0796-rotate-string/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
