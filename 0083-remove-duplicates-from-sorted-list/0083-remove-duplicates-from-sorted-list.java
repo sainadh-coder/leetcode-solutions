@@ -1,35 +1,21 @@
-/**
- * Definition for singly-linked list.
- * public class ListNode {
- *     int val;
- *     ListNode next;
- *     ListNode() {}
- *     ListNode(int val) { this.val = val; }
- *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
- * }
- */
-import java.util.*;
-
+import java.util.TreeSet;
 class Solution {
     public ListNode deleteDuplicates(ListNode head) {
-        if (head == null) return null;
-
-        Set<Integer> seen = new LinkedHashSet<>();
-
-        // Extract all values from the linked list
-        while (head != null) {
-            seen.add(head.val); // HashSet removes duplicates
-            head = head.next;
+        if (head == null) {
+            return null;
         }
-
-        // Create a new linked list from the set
+        TreeSet<Integer> s = new TreeSet<>();
+        ListNode curr = head;
+        while (curr != null) {
+            s.add(curr.val);
+            curr = curr.next;
+        }
         ListNode dummy = new ListNode(0);
-        ListNode current = dummy;
-        for (int val : seen) {
-            current.next = new ListNode(val);
-            current = current.next;
+        ListNode tail = dummy;
+        for (int num : s) {
+            tail.next = new ListNode(num);
+            tail = tail.next;
         }
-
         return dummy.next;
     }
 }
