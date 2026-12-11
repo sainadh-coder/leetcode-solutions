@@ -112,6 +112,7 @@ GitHub: https://github.com/sainadh-coder
 | [1563-stone-game-v](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1563-stone-game-v/) | Hard |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1582-special-positions-in-a-binary-matrix/) | Easy |
 | [1590-make-sum-divisible-by-p](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1590-make-sum-divisible-by-p/) | Medium |
+| [1664-ways-to-make-a-fair-array](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1664-ways-to-make-a-fair-array/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [1705-maximum-number-of-eaten-apples](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1705-maximum-number-of-eaten-apples/) | Medium |
@@ -806,6 +807,7 @@ GitHub: https://github.com/sainadh-coder
 | [1140-stone-game-ii](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1140-stone-game-ii/) | Medium |
 | [1590-make-sum-divisible-by-p](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1590-make-sum-divisible-by-p/) | Medium |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
+| [1664-ways-to-make-a-fair-array](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1664-ways-to-make-a-fair-array/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1872-stone-game-viii](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1872-stone-game-viii/) | Hard |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/sainadh-coder/leetcode-solutions/tree/main/2428-maximum-sum-of-an-hourglass/) | Medium |
