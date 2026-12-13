@@ -1,5 +1,4 @@
 public class Solution {
-
     public boolean judgeSquareSum(int c) {
         long left = 0;
         long right = (long) Math.sqrt(c); 
