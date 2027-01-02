@@ -231,6 +231,7 @@ GitHub: https://github.com/sainadh-coder
 | [1386-cinema-seat-allocation](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1590-make-sum-divisible-by-p](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1590-make-sum-divisible-by-p/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2043-simple-bank-system](https://github.com/sainadh-coder/leetcode-solutions/tree/main/2043-simple-bank-system/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sainadh-coder/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -300,6 +301,7 @@ GitHub: https://github.com/sainadh-coder
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1668-maximum-repeating-substring](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1668-maximum-repeating-substring/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1927-sum-game](https://github.com/sainadh-coder/leetcode-solutions/tree/main/1927-sum-game/) | Medium |
